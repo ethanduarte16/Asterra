@@ -1,0 +1,48 @@
+Asterra capture, 60.03 seconds
+Windows 10 | Java 21.0.13.1 | JVM processors 8 | max heap MiB 8192
+fabric_rendering_data_attachment_v1=0.3.48+73761d2e19 minecraft=1.21.1 sodium=0.6.13+mc1.21.1 immersive_portals_core=6.0.7 q_misc_util=6.0.7 imm_ptl=6.0.7 fabric_renderer_api_v1=3.4.0+9c40919e19 fabric_api_base=0.4.42+d1308ded19 cloth_config=15.0.140 realtectonics=0.1.4 asterra=0.3.1 neoforge=21.1.268 distanthorizons=3.3.0 fabric_block_view_api_v2=1.0.10+9afaaf8c19 
+Distant Horizons settings in this process:
+numberOfThreads = 4
+generatorPlan = "CHUNKS_ONLY"
+enableRendering = false
+lodChunkRenderDistanceRadius = 64
+
+New full chunks: 832  Existing chunk loads: 0
+Terrain fill: n=1362  mean=72.48 ms  p95 <=139 ms  max=635.27 ms
+Carving: n=1017  mean=27.70 ms  p95 <=53 ms  max=128.75 ms
+Decoration: n=1360  mean=12.19 ms  p95 <=27 ms  max=127.81 ms
+Server tick work: n=1201  mean=9.22 ms  p95 <=32 ms  max=135.21 ms
+Client frame interval: n=6639  mean=9.03 ms  p95 <=13 ms  max=156.87 ms
+Stage intervals are worker wall times and can overlap. Frames are sampled only for a local integrated client.
+Java execution samples: 16239
+Most sampled thread / leaf method pairs (counts):
+617  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Comparator.lambda$comparingDouble$8dcf42ea$1
+494  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Collections$ReverseComparator2.compare
+428  Tectonic chunk fill | com.realtectonics.mod.Caves$Field.air
+331  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.locks.ReentrantLock$Sync.lock
+316  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.remove
+299  Tectonic chunk fill | net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue
+214  DH-Render Loader Thread[1] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+200  DH-Render Loader Thread[2] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+191  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.putVal
+189  DH-Render Loader Thread[0] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+184  DH-Render Loader Thread[3] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+149  DH-Chunk Update Queue [asterra:west] Thread[0] | com.seibel.distanthorizons.core.pos.DhChunkPos_neoforge.squaredDistance
+128  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.addCount
+123  Tectonic chunk fill | net.minecraft.world.level.chunk.LinearPalette.idFor
+114  DH-Render Loader Thread[0] | java.util.concurrent.ConcurrentHashMap.get
+113  DH-LOD Builder Thread[0] | net.minecraft.world.level.chunk.PalettedContainer.get
+110  DH-Render Loader Thread[1] | java.util.concurrent.ConcurrentHashMap.get
+110  DH-LOD Builder Thread[3] | net.minecraft.world.level.chunk.PalettedContainer.get
+108  DH-Render Loader Thread[2] | java.util.concurrent.ConcurrentHashMap.get
+108  DH-LOD Builder Thread[1] | net.minecraft.world.level.chunk.PalettedContainer.get
+101  DH-Render Loader Thread[3] | java.util.concurrent.ConcurrentHashMap.get
+98  DH-Render Loader Thread[1] | com.seibel.distanthorizons.core.dataObjects.fullData.sources.FullDataSourceV2_neoforge.getDataPointAtBlockPos
+98  DH-LOD Builder Thread[2] | net.minecraft.world.level.chunk.PalettedContainer.get
+89  DH-Render Loader Thread[0] | com.seibel.distanthorizons.core.dataObjects.fullData.sources.FullDataSourceV2_neoforge.getDataPointAtBlockPos
+89  Tectonic chunk fill | com.realtectonics.mod.TectonicChunkGenerator.layerHash
+88  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.replaceNode
+83  DH-Render Loader Thread[3] | com.seibel.distanthorizons.core.dataObjects.fullData.sources.FullDataSourceV2_neoforge.getDataPointAtBlockPos
+82  Tectonic chunk fill | com.realtectonics.sim.Terrain.nearestRiver
+81  DH-Chunk Update Queue [asterra:west] Thread[0] | net.minecraft.world.level.chunk.PalettedContainer.get
+74  DH-World Gen Thread[1] | java.util.concurrent.locks.LockSupport.unpark

@@ -1,0 +1,157 @@
+[14:36:40] [main/INFO]: ModLauncher running: args [--username, JammedWhisky, --version, neoforge-21.1.268, --gameDir, C:\Asterra\v0.2, --assetsDir, C:\Users\Eef\AppData\Roaming\.minecraft\assets, --assetIndex, 17, --uuid, 33ebb899132c401dba538ee48fa5a532, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, ZjllZTA3ODItYmM0MC00M2NlLWEzY2UtZDZlZTk0YjA5NDYx, --xuid, 2533275033748533, --userType, msa, --versionType, release, --quickPlayPath, C:\Users\Eef\AppData\Roaming\.minecraft\quickPlay\java\1796240198935.json, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[14:36:40] [main/INFO]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[14:36:40] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[14:36:40] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[14:36:40] [main/INFO]: Trying GL version 4.6
+[14:36:41] [main/INFO]: Requested GL version 4.6 got version 4.6
+[14:36:41] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Eef/AppData/Roaming/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23121!/ Service=ModLauncher Env=CLIENT
+[14:36:41] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce RTX 3060/PCIe/SSE2 GL version 4.6.0 NVIDIA 596.49, NVIDIA Corporation
+[14:36:41] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[14:36:41] [main/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\Eef\AppData\Roaming\.minecraft\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[14:36:41] [main/INFO]: Found mod file "asterra-0.2.0.jar" [locator: {mods folder locator at C:\Asterra\v0.2\mods}, reader: mod manifest]
+[14:36:41] [main/INFO]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Asterra\v0.2\mods}, reader: mod manifest]
+[14:36:41] [main/INFO]: Found mod file "immersive_portals-6.0.7-all.jar" [locator: {mods folder locator at C:\Asterra\v0.2\mods}, reader: mod manifest]
+[14:36:41] [main/INFO]: Found mod file "realtectonics-neoforge-1.21.1-0.1.4.jar" [locator: {mods folder locator at C:\Asterra\v0.2\mods}, reader: mod manifest]
+[14:36:41] [main/INFO]: Found 2 dependencies adding them to mods collection
+[14:36:41] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[14:36:41] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[14:36:41] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Asterra Tectonic Atlas 0.2.0 (asterra)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Immersive Portals 6.0.7 (immersive_portals_core)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+		Realistic Tectonics 0.1.4 (realtectonics)
+[14:36:42] [main/INFO]: Compatibility level set to JAVA_17
+[14:36:42] [main/INFO]: Launching target 'forgeclient' with arguments [--version, neoforge-21.1.268, --gameDir, C:\Asterra\v0.2, --assetsDir, C:\Users\Eef\AppData\Roaming\.minecraft\assets, --uuid, 33ebb899132c401dba538ee48fa5a532, --username, JammedWhisky, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, ZjllZTA3ODItYmM0MC00M2NlLWEzY2UtZDZlZTk0YjA5NDYx, --xuid, 2533275033748533, --userType, msa, --versionType, release, --quickPlayPath, C:\Users\Eef\AppData\Roaming\.minecraft\quickPlay\java\1796240198935.json]
+[14:36:42] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[02Dec2026 14:36:44.205] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 241 milliseconds
+[02Dec2026 14:36:48.021] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Eef/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23192!/assets/.mcassetsroot' uses unexpected schema
+[02Dec2026 14:36:48.021] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Eef/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23192!/data/.mcassetsroot' uses unexpected schema
+[02Dec2026 14:36:48.044] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[02Dec2026 14:36:48.054] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: JammedWhisky
+[02Dec2026 14:36:48.126] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[02Dec2026 14:36:48.311] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[02Dec2026 14:36:48.355] [modloading-worker-0/INFO] [iPortal/]: Sodium is not present
+[02Dec2026 14:36:48.355] [modloading-worker-0/INFO] [iPortal/]: Iris is not present
+[02Dec2026 14:36:48.362] [modloading-worker-0/INFO] [iPortal/]: Loading Immersive Portals config
+[02Dec2026 14:36:48.393] [modloading-worker-0/INFO] [iPortal/]: iPortal Config Applied
+[02Dec2026 14:36:48.393] [modloading-worker-0/INFO] [iPortal/]: Immersive Portals Mod Initializing
+[02Dec2026 14:36:48.398] [modloading-worker-0/INFO] [qouteall.imm_ptl.core.network.ImmPtlNetworkConfig/]: Immersive Portals Core version 1.0.0
+[02Dec2026 14:36:48.448] [modloading-worker-0/INFO] [iPortal/]: Dimensional Threading is not present
+[02Dec2026 14:36:48.449] [modloading-worker-0/INFO] [iPortal/]: Gravity API is not present
+[02Dec2026 14:36:48.632] [Worker-Main-1/INFO] [qouteall.imm_ptl.core.compat.IPModInfoChecking/]: iPortal mod info fetched
+[02Dec2026 14:36:49.440] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping blit_screen
+[02Dec2026 14:36:49.445] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping blit_screen
+[02Dec2026 14:36:49.446] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping blit_screen in shouldAddUniform
+[02Dec2026 14:36:49.447] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui
+[02Dec2026 14:36:49.447] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui
+[02Dec2026 14:36:49.448] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui in shouldAddUniform
+[02Dec2026 14:36:49.448] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui_overlay
+[02Dec2026 14:36:49.449] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui_overlay
+[02Dec2026 14:36:49.449] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_gui_overlay in shouldAddUniform
+[02Dec2026 14:36:49.450] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position
+[02Dec2026 14:36:49.452] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position
+[02Dec2026 14:36:49.453] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position in shouldAddUniform
+[02Dec2026 14:36:49.454] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_color
+[02Dec2026 14:36:49.454] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_color
+[02Dec2026 14:36:49.454] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_color in shouldAddUniform
+[02Dec2026 14:36:49.455] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex
+[02Dec2026 14:36:49.455] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex
+[02Dec2026 14:36:49.455] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex in shouldAddUniform
+[02Dec2026 14:36:49.456] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex_color
+[02Dec2026 14:36:49.456] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex_color
+[02Dec2026 14:36:49.457] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping position_tex_color in shouldAddUniform
+[02Dec2026 14:36:49.457] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_text
+[02Dec2026 14:36:49.458] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_text
+[02Dec2026 14:36:49.459] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Shader Transform Skipping rendertype_text in shouldAddUniform
+[02Dec2026 14:36:49.492] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/immersive_portals_core,q_misc_util,imm_ptl, mod/cloth_config, mod/realtectonics, mod/asterra, mod/neoforge
+[02Dec2026 14:36:49.544] [Render thread/INFO] [net.minecraft.client.Minecraft/]: [ImmPtl] MixinExtra is working!
+[02Dec2026 14:36:49.591] [Worker-Main-6/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[02Dec2026 14:36:49.650] [Render thread/INFO] [qouteall.imm_ptl.core.render.ShaderCodeTransformation/]: Loaded Shader Code Transformation
+[02Dec2026 14:36:49.806] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[02Dec2026 14:36:50.928] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[02Dec2026 14:36:50.928] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[02Dec2026 14:36:50.971] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Speakers (Logitech PRO X Gaming Headset)
+[02Dec2026 14:36:50.972] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[02Dec2026 14:36:51.087] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[02Dec2026 14:36:51.093] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[02Dec2026 14:36:51.093] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[02Dec2026 14:36:51.093] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[02Dec2026 14:36:51.094] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[02Dec2026 14:36:51.096] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[02Dec2026 14:36:51.096] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[02Dec2026 14:36:51.097] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[02Dec2026 14:36:51.097] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[02Dec2026 14:36:51.161] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[02Dec2026 14:36:51.163] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[02Dec2026 14:36:51.163] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[02Dec2026 14:36:51.163] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[02Dec2026 14:36:51.163] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[02Dec2026 14:36:51.184] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[02Dec2026 14:36:51.231] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[02Dec2026 14:38:21.465] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1290 recipes
+[02Dec2026 14:38:21.613] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
+[02Dec2026 14:38:22.001] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Client world updated but not counted as cleanup
+[02Dec2026 14:38:22.067] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[02Dec2026 14:38:22.067] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[02Dec2026 14:38:34.917] [Server thread/INFO] [qouteall.imm_ptl.peripheral.dim_stack.DimStackManagement/]: Bedrock Replacement minecraft:overworld null
+[02Dec2026 14:38:34.918] [Server thread/INFO] [qouteall.imm_ptl.peripheral.dim_stack.DimStackManagement/]: Bedrock Replacement minecraft:the_nether null
+[02Dec2026 14:38:34.918] [Server thread/INFO] [qouteall.imm_ptl.peripheral.dim_stack.DimStackManagement/]: Bedrock Replacement minecraft:the_end null
+[02Dec2026 14:38:34.921] [Server thread/INFO] [qouteall.q_misc_util.dimension.DimensionIntId/]: Server dimension integer id mapping:
+minecraft:the_nether -> -1
+minecraft:overworld -> 0
+minecraft:the_end -> 1
+[02Dec2026 14:38:34.921] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[02Dec2026 14:38:35.203] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[02Dec2026 14:38:35.262] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[02Dec2026 14:38:35.262] [Server thread/INFO] [qouteall.imm_ptl.core.portal.custom_portal_gen.CustomPortalGenManager/]: Processing custom portal generation
+[02Dec2026 14:38:35.276] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 346 ms
+[02Dec2026 14:38:35.327] [Server thread/INFO] [iPortal/]: Server performance level: good
+[02Dec2026 14:38:35.327] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 16, from 10
+[02Dec2026 14:38:35.327] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[02Dec2026 14:38:35.598] [Render thread/INFO] [qouteall.imm_ptl.core.network.ImmPtlNetworkConfig/]: Client received ImmPtl config packet. Server mod version: 1.0.0
+[02Dec2026 14:38:35.750] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: JammedWhisky[local:E:c73acdce] logged in with entity id 26 at (7286.407687875315, 85.52153019946249, -1919.909918219918)
+[02Dec2026 14:38:35.819] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Client world updated but not counted as cleanup
+[02Dec2026 14:38:35.834] [Render thread/INFO] [qouteall.imm_ptl.core.ClientWorldLoader/]: WorldRenderer reloaded minecraft:overworld
+[02Dec2026 14:38:35.844] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: JammedWhisky joined the game
+[02Dec2026 14:38:35.865] [Render thread/INFO] [qouteall.q_misc_util.MiscNetworking/]: Client received dim intId sync packet
+minecraft:the_nether -> -1
+minecraft:overworld -> 0
+minecraft:the_end -> 1
+[02Dec2026 14:38:35.865] [Render thread/INFO] [qouteall.q_misc_util.MiscNetworking/]: Client accepted dimension type mapping {ResourceKey[minecraft:dimension / minecraft:overworld]=ResourceKey[minecraft:dimension_type / realtectonics:tall_overworld], ResourceKey[minecraft:dimension / minecraft:the_nether]=ResourceKey[minecraft:dimension_type / minecraft:the_nether], ResourceKey[minecraft:dimension / minecraft:the_end]=ResourceKey[minecraft:dimension_type / minecraft:the_end]}
+[02Dec2026 14:38:35.867] [Server thread/INFO] [iPortal/]: Player login 7910 ServerPlayer['JammedWhisky'/26, l='ServerWorld minecraft:overworld Asterra Seed 42', x=7286.41, y=85.52, z=-1919.91]
+[02Dec2026 14:38:35.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Immersive Portals] You are using Nvidia videocard. The game may crash because of a Nvidia driver bug. It's recommended to install Sodium to workaround this issue. Details: https://github.com/CaffeineMC/sodium-fabric/issues/1486
+[02Dec2026 14:38:36.066] [Render thread/INFO] [net.minecraft.client.multiplayer.ClientPacketListener/]: [ImmPtl] Client accepted position packet minecraft:overworld 7286.407687875315 85.52153019946249 -1919.909918219918
+[02Dec2026 14:38:36.071] [Render thread/INFO] [iPortal/]: Global Portals Updated minecraft:overworld
+[02Dec2026 14:38:36.072] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[02Dec2026 14:38:36.630] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+[02Dec2026 14:38:50.767] [Render thread/INFO] [net.minecraft.client.multiplayer.ClientPacketListener/]: [ImmPtl] Client accepted position packet minecraft:overworld 12111.5 118.0 5232.5
+[02Dec2026 14:38:51.245] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2132ms or 42 ticks behind
+[02Dec2026 14:39:06.874] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.cod.ambient
+[02Dec2026 14:39:08.177] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.puffer_fish.ambient
+[02Dec2026 14:39:08.426] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.tropical_fish.ambient
+[02Dec2026 14:39:58.828] [Render thread/INFO] [net.minecraft.client.multiplayer.ClientPacketListener/]: [ImmPtl] Client accepted position packet minecraft:overworld -12588.5 79.0 3230.5
+[02Dec2026 14:40:22.713] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[02Dec2026 14:40:22.727] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:overworld Asterra Seed 42'/minecraft:overworld
+[02Dec2026 14:40:22.750] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:the_nether Asterra Seed 42'/minecraft:the_nether
+[02Dec2026 14:40:22.750] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:the_end Asterra Seed 42'/minecraft:the_end
+[02Dec2026 14:40:24.754] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[02Dec2026 14:40:24.785] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: JammedWhisky lost connection: Disconnected
+[02Dec2026 14:40:24.785] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: JammedWhisky left the game
+[02Dec2026 14:40:24.798] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[02Dec2026 14:40:24.814] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[02Dec2026 14:40:24.815] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[02Dec2026 14:40:24.815] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[02Dec2026 14:40:26.466] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:overworld Asterra Seed 42'/minecraft:overworld
+[02Dec2026 14:40:27.689] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:the_nether Asterra Seed 42'/minecraft:the_nether
+[02Dec2026 14:40:27.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerWorld minecraft:the_end Asterra Seed 42'/minecraft:the_end
+[02Dec2026 14:40:27.702] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (Asterra-Seed42): All chunks are saved
+[02Dec2026 14:40:27.703] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02Dec2026 14:40:27.703] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02Dec2026 14:40:27.703] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[02Dec2026 14:40:27.842] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Client cleanup
+[02Dec2026 14:40:27.845] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Client exit world

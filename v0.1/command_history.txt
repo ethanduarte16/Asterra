@@ -1,0 +1,3 @@
+/give @p minecraft:filled_map[minecraft:map_id=5]
+/give @p minecraft:filled_map
+/effect give @s minecraft:night_vision infinite

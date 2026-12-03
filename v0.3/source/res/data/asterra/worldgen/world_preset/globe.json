@@ -1,0 +1,126 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "biome_source": {
+          "type": "realtectonics:planet",
+          "pack": "auto"
+        },
+        "settings": "realtectonics:planet"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "asterra:prime": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 0,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    },
+    "asterra:east": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 1,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    },
+    "asterra:far": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 2,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    },
+    "asterra:west": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 3,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    },
+    "asterra:north": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 4,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    },
+    "asterra:south": {
+      "type": "realtectonics:tall_overworld",
+      "generator": {
+        "type": "realtectonics:planet",
+        "settings": "realtectonics:planet",
+        "biome_source": {
+          "type": "asterra:face",
+          "face": 5,
+          "source": {
+            "type": "realtectonics:planet",
+            "pack": "auto"
+          }
+        }
+      }
+    }
+  }
+}

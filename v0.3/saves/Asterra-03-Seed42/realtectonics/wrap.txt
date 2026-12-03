@@ -1,0 +1,1 @@
+portal global create_inward_wrapping -16384 -131072 16383 131071

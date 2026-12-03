@@ -1,0 +1,48 @@
+Asterra capture, 30.02 seconds
+Linux | Java 21.0.13.1 | JVM processors 3 | max heap MiB 2600
+fabric_rendering_data_attachment_v1=0.3.48+73761d2e19 minecraft=1.21.1 sodium=0.6.13+mc1.21.1 immersive_portals_core=6.0.7 q_misc_util=6.0.7 imm_ptl=6.0.7 fabric_renderer_api_v1=3.4.0+9c40919e19 fabric_api_base=0.4.42+d1308ded19 cloth_config=15.0.140 realtectonics=0.1.4 asterra=0.3.1 neoforge=21.1.268 distanthorizons=3.3.0 fabric_block_view_api_v2=1.0.10+9afaaf8c19 
+Distant Horizons settings in this process:
+numberOfThreads = 2
+generatorPlan = "CHUNKS_ONLY"
+enableRendering = false
+lodChunkRenderDistanceRadius = 64
+
+New full chunks: 133  Existing chunk loads: 0
+Terrain fill: n=283  mean=106.50 ms  p95 <=202 ms  max=356.40 ms
+Carving: n=213  mean=59.47 ms  p95 <=115 ms  max=172.72 ms
+Decoration: n=170  mean=30.09 ms  p95 <=75 ms  max=160.25 ms
+Server tick work: n=558  mean=50.72 ms  p95 <=111 ms  max=468.41 ms
+Client frame interval: n=98  mean=290.36 ms  p95 <=467 ms  max=809.48 ms
+Stage intervals are worker wall times and can overlap. Frames are sampled only for a local integrated client.
+Java execution samples: 1977
+Most sampled thread / leaf method pairs (counts):
+65  Tectonic chunk fill | com.realtectonics.sim.Terrain.catmull
+48  Tectonic chunk fill | net.minecraft.util.Mth.lerp
+48  Server thread | java.util.concurrent.CompletableFuture.getNow
+44  Server thread | net.minecraft.world.level.chunk.LevelChunk.getBlockState
+41  Server thread | net.minecraft.world.level.Level.getBlockState
+37  DH-Chunk Update Queue [asterra:north] Thread[0] | com.seibel.distanthorizons.core.pos.DhChunkPos_neoforge.equals
+33  Tectonic chunk fill | net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue
+27  Tectonic chunk fill | net.minecraft.world.level.chunk.PalettedContainer.getAndSet
+26  Worker-Main-4 | com.realtectonics.sim.Terrain.catmull
+23  Tectonic chunk fill | java.lang.StrictMath.floor
+22  Tectonic chunk fill | com.realtectonics.sim.Terrain.cubic
+22  Server thread | asterra.Rim.peer
+21  DH-Chunk Update Queue [asterra:north] Thread[0] | net.minecraft.world.level.chunk.LevelChunk.getBlockState
+20  DH-Chunk Update Queue [asterra:north] Thread[0] | com.seibel.distanthorizons.core.api.internal.chunkUpdating.ChunkUpdateQueueManager_neoforge.tryDispatchReadyChunkUpdate
+18  Asterra map raster | com.realtectonics.sim.MapLayers.height
+16  Tectonic chunk fill | com.realtectonics.sim.Terrain.nearestRiver
+15  Worker-Main-1 | com.realtectonics.sim.Terrain.catmull
+14  Tectonic chunk fill | java.lang.StrictMath.floorOrCeil
+14  Tectonic chunk fill | com.realtectonics.sim.Terrain.grad
+14  Server thread | java.lang.invoke.MethodHandleImpl.profileBoolean
+13  Tectonic chunk fill | com.realtectonics.sim.Terrain.bilinear
+13  Worker-Main-3 | com.realtectonics.sim.Terrain.catmull
+12  Tectonic chunk fill | java.lang.Math.min
+12  Server thread | net.minecraft.world.level.chunk.PalettedContainer.get
+11  Tectonic chunk fill | java.lang.Math.floor
+10  Server thread | net.minecraft.world.level.ChunkPos.asLong
+10  DH-Chunk Update Queue [asterra:north] Thread[0] | net.minecraft.world.level.chunk.ChunkAccess.getNoiseBiome
+10  Server thread | java.lang.Math.addExact
+10  Tectonic chunk fill | com.realtectonics.mod.TectonicChunkGenerator.fill$mixinextras$wrapped$70
+10  Server thread | net.minecraft.world.level.LevelReader.getChunk

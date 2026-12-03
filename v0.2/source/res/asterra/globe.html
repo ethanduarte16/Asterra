@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asterra · Planet atlas</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#101b22;color:#eff1e9;font:16px system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:20px}header,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:26px;margin:0}p{color:#bbc9c9}select,button{font:inherit;color:inherit;background:#23353d;border:1px solid #536970;border-radius:5px;padding:6px}canvas{width:100%;height:clamp(300px,63vh,680px);touch-action:none;display:block;background:#0d171e;margin:12px 0;border-radius:8px}output{font:15px monospace}#legend span{margin-right:12px}i{display:inline-block;width:12px;height:12px;margin-right:4px}</style>
+<main><header><h1>Planet atlas</h1><span id="seed"></span></header><p id="help">Drag the globe to rotate. Scroll to zoom. Click a location for its block coordinates.</p><div class="bar"><label>View <select id="view"><option>Globe</option><option>Flat atlas</option></select></label><label>Layer <select id="layer"><option>Relief</option><option>Plates</option><option>Geological provinces</option></select></label><button id="reset">Reset view</button></div><canvas id="map" aria-label="Whole planet map"></canvas><output id="readout">Select a location.</output><p id="legend"></p></main>
+<script>
+const model=MODEL_DATA, images=LAYER_DATA, TAU=2*Math.PI, rad=Math.PI/180;
+const canvas=document.querySelector('#map'), ctx=canvas.getContext('2d'), view=document.querySelector('#view'),layer=document.querySelector('#layer'),readout=document.querySelector('#readout');
+const wrap=(v,n)=>((v%n)+n)%n, limit=(n,a,b)=>Math.max(a,Math.min(b,n));
+const rocks=['Mixed','Oceanic crust','Craton','Mountain belt','Volcanic arc','Sedimentary basin'];
+const colors=[0x888888,3424335,13802392,8216488,12608058,14731642];
+let textures=[],lon=0,lat=0,zoom=1,drag=null,dirty=false;
+function locate(px,py){
+ const w=canvas.width,h=canvas.height;
+ if(view.selectedIndex===1){const width=Math.min(w,h*2),height=width/2;
+ const u=(px-(w-width)/2)/width,v=(py-(h-height)/2)/height;
+ if(u<0||u>=1||v<0||v>=1)return null;return [(u-.5)*TAU,1-2*v];}
+ const radius=.47*Math.min(w,h)*zoom,a=(px-w/2)/radius,b=(h/2-py)/radius,sq=a*a+b*b;
+ if(sq>1)return null;const front=Math.sqrt(1-sq);
+ return [lon+Math.atan2(a,front*Math.cos(lat)-b*Math.sin(lat)),limit(b*Math.cos(lat)+front*Math.sin(lat),-1,1)];
+}
+function sample(tex,point){let u=wrap(model.u/model.w+point[0]/TAU,1),v=(1-point[1])/2;
+ return 4*(Math.floor(u*tex.width)+Math.min(tex.height-1,Math.floor(v*tex.height))*tex.width);}
+function draw(){dirty=false;if(!textures.length)return;
+ const w=canvas.width=Math.max(1,Math.round(canvas.clientWidth)),h=canvas.height=Math.max(1,Math.round(canvas.clientHeight));
+ const tex=textures[layer.selectedIndex], frame=ctx.createImageData(w,h);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){const p=locate(x+.5,y+.5);if(!p)continue;
+ const i=sample(tex,p),o=(y*w+x)*4;frame.data[o]=tex.data[i];frame.data[o+1]=tex.data[i+1];frame.data[o+2]=tex.data[i+2];frame.data[o+3]=255;}
+ ctx.putImageData(frame,0,0);
+ document.querySelector('#legend').innerHTML=layer.selectedIndex===2?rocks.map((n,i)=>'<span><i style="background:#'+colors[i].toString(16).padStart(6,'0')+'"></i>'+n+'</span>').join(''):layer.selectedIndex===1?'Colors identify plates. White marks their boundaries.':'Relief from the geological simulation. Blue indicates water.';
+}
+function schedule(){if(!dirty){dirty=true;requestAnimationFrame(draw);}}
+function pick(x,y){const p=locate(x,y);if(!p)return;
+ const longitude=wrap(p[0]+Math.PI,TAU)-Math.PI,xBlock=Math.floor(longitude/TAU*model.w*model.step);
+ const zBlock=Math.floor(((1-p[1])*model.h/2-model.v)*model.step);
+ const tex=textures[2],i=sample(tex,p),d=tex.data,col=(d[i]<<16)+(d[i+1]<<8)+d[i+2];
+ readout.textContent='X '+xBlock+'   Z '+zBlock+'   |   latitude '+(Math.asin(p[1])/rad).toFixed(2)+'°   longitude '+(longitude/rad).toFixed(2)+'°   |   '+(rocks[colors.indexOf(col)]||'geological province');}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,lon,lat};};
+canvas.onpointermove=e=>{if(!drag||view.selectedIndex)return;lon=drag.lon-(e.clientX-drag.x)*.006/zoom;lat=limit(drag.lat+(e.clientY-drag.y)*.006/zoom,-Math.PI/2,Math.PI/2);schedule();};
+canvas.onpointerup=e=>{if(drag&&textures.length&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<4){const r=canvas.getBoundingClientRect();pick((e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height);}drag=null;};
+canvas.onpointercancel=()=>{drag=null;};canvas.onwheel=e=>{if(!view.selectedIndex){e.preventDefault();zoom=limit(zoom*Math.exp(-e.deltaY*.001),.6,5);schedule();}};
+view.onchange=()=>{document.querySelector('#help').textContent=view.selectedIndex?'Click the flat atlas for block coordinates. North is up.':'Drag the globe to rotate. Scroll to zoom. Click a location for its block coordinates.';schedule();};
+layer.onchange=schedule;document.querySelector('#reset').onclick=()=>{lat=0;lon=0;zoom=1;schedule();};
+document.querySelector('#seed').textContent='Seed '+model.seed+' · '+(model.w*model.step).toLocaleString()+' blocks around';
+Promise.all(images.map(async url=>{const im=new Image();im.src=url;await im.decode();const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const g=c.getContext('2d');g.drawImage(im,0,0);return g.getImageData(0,0,c.width,c.height);})).then(ts=>{textures=ts;schedule();});window.onresize=schedule;
+</script></html>

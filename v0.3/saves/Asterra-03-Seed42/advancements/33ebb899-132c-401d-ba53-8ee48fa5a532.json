@@ -1,0 +1,97 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-02 15:20:42 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:cold_ocean": "2026-12-02 16:44:19 -0500",
+      "minecraft:snowy_slopes": "2026-12-03 16:24:00 -0500",
+      "minecraft:stony_peaks": "2026-12-02 15:59:36 -0500",
+      "minecraft:forest": "2026-12-02 15:20:46 -0500",
+      "minecraft:sparse_jungle": "2026-12-02 16:15:07 -0500",
+      "minecraft:deep_ocean": "2026-12-03 16:29:47 -0500",
+      "minecraft:river": "2026-12-02 15:22:57 -0500",
+      "minecraft:stony_shore": "2026-12-02 16:48:56 -0500",
+      "minecraft:snowy_plains": "2026-12-02 16:43:57 -0500",
+      "minecraft:frozen_peaks": "2026-12-02 16:01:09 -0500",
+      "minecraft:deep_cold_ocean": "2026-12-02 16:44:36 -0500",
+      "minecraft:frozen_ocean": "2026-12-02 16:45:18 -0500",
+      "minecraft:desert": "2026-12-02 15:25:06 -0500",
+      "minecraft:deep_frozen_ocean": "2026-12-02 16:45:03 -0500",
+      "minecraft:ocean": "2026-12-03 16:26:12 -0500",
+      "minecraft:grove": "2026-12-03 16:24:55 -0500",
+      "minecraft:meadow": "2026-12-02 15:59:57 -0500",
+      "minecraft:birch_forest": "2026-12-03 16:26:00 -0500",
+      "minecraft:windswept_hills": "2026-12-02 15:24:52 -0500",
+      "minecraft:old_growth_spruce_taiga": "2026-12-02 16:14:42 -0500",
+      "minecraft:savanna": "2026-12-02 16:05:44 -0500",
+      "minecraft:plains": "2026-12-02 15:22:33 -0500",
+      "minecraft:jagged_peaks": "2026-12-02 16:37:18 -0500"
+    },
+    "done": false
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-02 16:45:43 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-03 16:30:59 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

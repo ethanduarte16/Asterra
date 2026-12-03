@@ -1,0 +1,30 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-02 14:24:21 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-12-02 14:39:35 -0500",
+      "minecraft:stony_peaks": "2026-12-02 14:26:52 -0500",
+      "minecraft:forest": "2026-12-02 14:24:22 -0500",
+      "minecraft:sparse_jungle": "2026-12-02 14:38:51 -0500",
+      "minecraft:river": "2026-12-02 14:27:12 -0500",
+      "minecraft:lukewarm_ocean": "2026-12-02 14:39:32 -0500",
+      "minecraft:stony_shore": "2026-12-02 14:39:37 -0500",
+      "minecraft:frozen_peaks": "2026-12-02 14:26:46 -0500",
+      "minecraft:frozen_ocean": "2026-12-02 14:28:13 -0500",
+      "minecraft:deep_frozen_ocean": "2026-12-02 14:28:27 -0500",
+      "minecraft:jungle": "2026-12-02 14:38:56 -0500",
+      "minecraft:birch_forest": "2026-12-02 14:25:19 -0500",
+      "minecraft:windswept_hills": "2026-12-02 14:27:01 -0500",
+      "minecraft:savanna": "2026-12-02 14:40:01 -0500",
+      "minecraft:jagged_peaks": "2026-12-02 14:25:24 -0500",
+      "minecraft:warm_ocean": "2026-12-02 14:39:31 -0500"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

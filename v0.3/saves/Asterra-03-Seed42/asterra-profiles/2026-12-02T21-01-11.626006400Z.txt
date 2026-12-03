@@ -1,0 +1,48 @@
+Asterra capture, 60.02 seconds
+Windows 10 | Java 21.0.13.1 | JVM processors 8 | max heap MiB 8192
+fabric_rendering_data_attachment_v1=0.3.48+73761d2e19 minecraft=1.21.1 sodium=0.6.13+mc1.21.1 immersive_portals_core=6.0.7 q_misc_util=6.0.7 imm_ptl=6.0.7 fabric_renderer_api_v1=3.4.0+9c40919e19 fabric_api_base=0.4.42+d1308ded19 cloth_config=15.0.140 realtectonics=0.1.4 asterra=0.3.1 neoforge=21.1.268 distanthorizons=3.3.0 fabric_block_view_api_v2=1.0.10+9afaaf8c19 
+Distant Horizons settings in this process:
+numberOfThreads = 4
+generatorPlan = "CHUNKS_ONLY"
+enableRendering = false
+lodChunkRenderDistanceRadius = 64
+
+New full chunks: 948  Existing chunk loads: 0
+Terrain fill: n=1306  mean=169.77 ms  p95 <=600 ms  max=10238.95 ms
+Carving: n=1302  mean=49.36 ms  p95 <=108 ms  max=594.30 ms
+Decoration: n=1140  mean=21.92 ms  p95 <=66 ms  max=297.53 ms
+Server tick work: n=1159  mean=23.65 ms  p95 <=82 ms  max=374.61 ms
+Client frame interval: n=5545  mean=10.71 ms  p95 <=20 ms  max=695.57 ms
+Stage intervals are worker wall times and can overlap. Frames are sampled only for a local integrated client.
+Java execution samples: 5559
+Most sampled thread / leaf method pairs (counts):
+88  DH-Chunk Update Queue [asterra:south] Thread[0] | java.util.Comparator.lambda$comparingDouble$8dcf42ea$1
+74  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Comparator.lambda$comparingDouble$8dcf42ea$1
+70  Tectonic chunk fill | com.realtectonics.mod.Caves$Field.air
+66  DH-Chunk Update Queue [asterra:far] Thread[0] | java.util.Collections$ReverseComparator2.compare
+63  DH-Chunk Update Queue [asterra:far] Thread[0] | java.util.Comparator.lambda$comparingDouble$8dcf42ea$1
+63  Tectonic chunk fill | net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue
+58  DH-Render Loader Thread[1] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+57  DH-Render Loader Thread[0] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+57  DH-Render Loader Thread[3] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+56  DH-Render Loader Thread[2] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+54  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Collections$ReverseComparator2.compare
+42  DH-Render Loader Thread[2] | java.util.concurrent.ConcurrentHashMap.get
+42  DH-Chunk Update Queue [asterra:south] Thread[0] | java.util.concurrent.ConcurrentHashMap.remove
+41  DH-LOD Builder Thread[3] | net.minecraft.world.level.chunk.PalettedContainer.get
+40  DH-Render Loader Thread[1] | java.util.concurrent.ConcurrentHashMap.get
+40  Tectonic chunk fill | com.realtectonics.mod.TectonicChunkGenerator.fill$mixinextras$wrapped$70
+39  DH-Render Loader Thread[0] | java.util.concurrent.ConcurrentHashMap.get
+38  DH-Chunk Update Queue [asterra:south] Thread[0] | java.util.Collections$ReverseComparator2.compare
+36  DH-Chunk Update Queue [asterra:far] Thread[0] | java.util.concurrent.locks.ReentrantLock$Sync.lock
+35  DH-Chunk Update Queue [asterra:south] Thread[0] | java.util.concurrent.ConcurrentHashMap.addCount
+35  DH-Chunk Update Queue [asterra:far] Thread[0] | java.util.concurrent.ConcurrentHashMap.remove
+35  DH-LOD Builder Thread[1] | net.minecraft.world.level.chunk.PalettedContainer.get
+34  DH-Render Loader Thread[3] | java.util.concurrent.ConcurrentHashMap.get
+34  DH-Render Loader Thread[1] | com.seibel.distanthorizons.core.dataObjects.fullData.sources.FullDataSourceV2_neoforge.getDataPointAtBlockPos
+33  Tectonic chunk fill | net.minecraft.util.Mth.lerp2
+33  DH-LOD Builder Thread[0] | net.minecraft.world.level.chunk.PalettedContainer.get
+32  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.addCount
+31  Tectonic chunk fill | com.realtectonics.sim.Terrain.nearestRiver
+31  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.locks.ReentrantLock$Sync.lock
+30  DH-LOD Builder Thread[2] | net.minecraft.world.level.chunk.PalettedContainer.get

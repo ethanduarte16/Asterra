@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="asterra"
+version="0.2.0"
+displayName="Asterra Tectonic Atlas"
+description="An offline globe and planetary survey for Realistic Tectonics."
+[[dependencies.asterra]]
+modId="realtectonics"
+type="required"
+versionRange="[0.1.4]"
+ordering="AFTER"
+side="BOTH"

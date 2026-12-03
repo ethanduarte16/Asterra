@@ -1,0 +1,48 @@
+Asterra capture, 60.04 seconds
+Windows 10 | Java 21.0.13.1 | JVM processors 8 | max heap MiB 8192
+fabric_rendering_data_attachment_v1=0.3.48+73761d2e19 minecraft=1.21.1 sodium=0.6.13+mc1.21.1 immersive_portals_core=6.0.7 q_misc_util=6.0.7 imm_ptl=6.0.7 fabric_renderer_api_v1=3.4.0+9c40919e19 fabric_api_base=0.4.42+d1308ded19 cloth_config=15.0.140 realtectonics=0.1.4 asterra=0.3.1 neoforge=21.1.268 distanthorizons=3.3.0 fabric_block_view_api_v2=1.0.10+9afaaf8c19 
+Distant Horizons settings in this process:
+numberOfThreads = 4
+generatorPlan = "CHUNKS_ONLY"
+enableRendering = false
+lodChunkRenderDistanceRadius = 64
+
+New full chunks: 986  Existing chunk loads: 0
+Terrain fill: n=1719  mean=56.01 ms  p95 <=115 ms  max=396.66 ms
+Carving: n=1248  mean=24.97 ms  p95 <=43 ms  max=83.31 ms
+Decoration: n=1748  mean=13.05 ms  p95 <=35 ms  max=210.59 ms
+Server tick work: n=1202  mean=8.75 ms  p95 <=27 ms  max=201.18 ms
+Client frame interval: n=6720  mean=8.92 ms  p95 <=13 ms  max=81.96 ms
+Stage intervals are worker wall times and can overlap. Frames are sampled only for a local integrated client.
+Java execution samples: 15419
+Most sampled thread / leaf method pairs (counts):
+525  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Comparator.lambda$comparingDouble$8dcf42ea$1
+415  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.Collections$ReverseComparator2.compare
+338  Tectonic chunk fill | com.realtectonics.mod.Caves$Field.air
+299  Tectonic chunk fill | net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue
+297  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.locks.ReentrantLock$Sync.lock
+250  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.remove
+158  DH-World Gen Thread[1] | java.util.concurrent.locks.LockSupport.unpark
+153  DH-World Gen Thread[0] | java.util.concurrent.locks.LockSupport.unpark
+152  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.putVal
+151  DH-Chunk Update Queue [asterra:west] Thread[0] | com.seibel.distanthorizons.core.pos.DhChunkPos_neoforge.squaredDistance
+133  DH-World Gen Thread[3] | java.util.concurrent.locks.LockSupport.unpark
+132  DH-Render Loader Thread[3] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+131  DH-World Gen Thread[2] | java.util.concurrent.locks.LockSupport.unpark
+131  Tectonic chunk fill | net.minecraft.world.level.chunk.LinearPalette.idFor
+130  DH-Render Loader Thread[0] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+128  DH-Render Loader Thread[2] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+122  DH-Render Loader Thread[1] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox_neoforge.applyLightToRangeAndPopulateNewSgements
+107  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.addCount
+104  DH-Chunk Update Queue [asterra:west] Thread[0] | net.minecraft.world.level.chunk.PalettedContainer.get
+102  Tectonic chunk fill | com.realtectonics.sim.Terrain.cubic
+102  Tectonic chunk fill | com.realtectonics.mod.TectonicChunkGenerator.fill$mixinextras$wrapped$70
+100  Tectonic chunk fill | com.realtectonics.sim.Terrain.nearestRiver
+94  DH-LOD Builder Thread[0] | net.minecraft.world.level.chunk.PalettedContainer.get
+82  DH-Render Loader Thread[2] | java.util.concurrent.ConcurrentHashMap.get
+81  DH-LOD Builder Thread[1] | net.minecraft.world.level.chunk.PalettedContainer.get
+81  Tectonic chunk fill | com.realtectonics.sim.Terrain.surface
+81  DH-LOD Builder Thread[2] | net.minecraft.world.level.chunk.PalettedContainer.get
+80  DH-Chunk Update Queue [asterra:west] Thread[0] | java.util.concurrent.ConcurrentHashMap.replaceNode
+79  DH-Render Loader Thread[1] | java.util.concurrent.ConcurrentHashMap.get
+78  DH-World Gen Thread[2] | net.minecraft.world.level.chunk.PalettedContainer.get

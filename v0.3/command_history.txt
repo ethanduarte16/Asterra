@@ -1,0 +1,4 @@
+/execute in asterra:prime run tp @s -2952 96 4084 0 25
+/asterra profile start 60
+/time set night
+/time set day
